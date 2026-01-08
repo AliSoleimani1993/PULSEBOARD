@@ -34,7 +34,7 @@ function App() {
       .catch((err) => console.error("Error adding message:", err));
   }
 
-  // 🔹 Delete message
+  
   function deleteMessage(id) {
     fetch(`${API_URL}/messages/${id}`, {
       method: "DELETE",
